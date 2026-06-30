@@ -3,9 +3,9 @@ import localFont from "next/font/local";
 import { ThemeScript } from "@/components/theme/ThemeScript";
 import "./globals.css";
 
-const peyda = localFont({
-  src: "../../public/fonts/PeydaWebVF_subset.woff2",
-  variable: "--font-peyda",
+const iranYekan = localFont({
+  src: "../../public/fonts/IRANYekanXVF.woff",
+  variable: "--font-iran-yekan",
   display: "swap",
   preload: true,
 });
@@ -27,7 +27,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="fa" dir="rtl" className={peyda.variable} suppressHydrationWarning>
+    <html
+      lang="fa"
+      dir="rtl"
+      className={iranYekan.variable}
+      suppressHydrationWarning
+    >
       <head>
         <ThemeScript />
       </head>

@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: var(--font-peyda), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-iran-yekan), ui-sans-serif, system-ui, sans-serif;
 
   --color-background: var(--app-bg);
   --color-background-elevated: var(--app-bg-elevated);
@@ -72,7 +72,7 @@
 html {
   min-height: 100%;
   background: var(--app-bg);
-  font-family: var(--font-peyda), ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-iran-yekan), ui-sans-serif, system-ui, sans-serif;
   text-rendering: optimizeLegibility;
 }
 
