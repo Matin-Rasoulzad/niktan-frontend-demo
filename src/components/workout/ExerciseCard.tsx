@@ -16,24 +16,32 @@ export function ExerciseCard({
   priority = false,
   onSelect,
 }: ExerciseCardProps) {
+  const difficultyLabel = exercise.difficulty ?? "سطح تمرین";
+
   const content = (
     <>
-      <MediaFrame
-        src={exercise.imageUrl}
-        alt={`تصویر حرکت ${exercise.title}`}
-        priority={priority}
-        className="aspect-square min-h-[104px]"
-      />
+      <div className="flex min-w-0 flex-col items-center gap-3">
+        <MediaFrame
+          src={exercise.imageUrl}
+          alt={`تصویر حرکت ${exercise.title}`}
+          priority={priority}
+          className="aspect-square min-h-[104px] w-full"
+        />
+        <span className="inline-flex min-h-8 w-full items-center justify-center gap-1.5 rounded-2xl bg-surface-2 px-2 text-xs font-bold text-muted">
+          <Clock3 aria-hidden="true" size={14} />
+          <span className="truncate">{difficultyLabel}</span>
+        </span>
+      </div>
 
       <div className="min-w-0">
         <div className="flex items-start justify-between gap-3">
           <div className="min-w-0">
-            <h2 className="text-lg font-black leading-7 text-foreground">
+            <h2 className="max-w-full text-balance text-lg font-black leading-8 text-foreground [overflow-wrap:anywhere]">
               {exercise.title}
             </h2>
             <p
               dir="ltr"
-              className="mt-1 truncate text-left text-xs font-semibold text-muted"
+              className="mt-1 max-w-full truncate text-center text-xs font-semibold text-muted"
             >
               {exercise.englishName}
             </p>
@@ -59,10 +67,6 @@ export function ExerciseCard({
             <MuscleChip active>{exercise.primaryMuscle}</MuscleChip>
           ) : null}
           {exercise.equipment ? <MuscleChip>{exercise.equipment}</MuscleChip> : null}
-          <span className="inline-flex items-center gap-1.5 text-xs font-bold text-muted">
-            <Clock3 aria-hidden="true" size={14} />
-            {exercise.difficulty ?? "سطح تمرین"}
-          </span>
         </div>
       </div>
     </>

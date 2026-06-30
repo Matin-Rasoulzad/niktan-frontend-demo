@@ -57,13 +57,13 @@ export function ExerciseDetailDialog({
                   className="mx-auto mb-4 h-1.5 w-16 rounded-full bg-border md:hidden"
                 />
 
-                <div className="text-center md:text-start">
-                  <Dialog.Title className="text-2xl font-black leading-9 text-foreground md:text-3xl">
+                <div className="text-center">
+                  <Dialog.Title className="mx-auto max-w-full text-balance px-2 text-2xl font-black leading-9 text-foreground [overflow-wrap:anywhere] md:text-3xl">
                     {exercise.title}
                   </Dialog.Title>
                   <Dialog.Description
                     dir="ltr"
-                    className="mt-1 text-left text-sm font-semibold text-muted md:text-start"
+                    className="mx-auto mt-1 block w-full max-w-full truncate text-center text-sm font-semibold text-muted"
                   >
                     {exercise.englishName}
                   </Dialog.Description>
