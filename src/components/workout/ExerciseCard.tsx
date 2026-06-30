@@ -1,0 +1,88 @@
+import { ChevronLeft, Clock3 } from "lucide-react";
+import { MediaFrame } from "@/components/ui/MediaFrame";
+import { MetricPill } from "@/components/ui/MetricPill";
+import { MuscleChip } from "@/components/ui/MuscleChip";
+import type { Exercise } from "@/features/workout";
+
+type ExerciseCardProps = {
+  exercise: Exercise;
+  priority?: boolean;
+  onSelect?: (exercise: Exercise) => void;
+};
+
+export function ExerciseCard({
+  exercise,
+  priority = false,
+  onSelect,
+}: ExerciseCardProps) {
+  const content = (
+    <>
+      <MediaFrame
+        src={exercise.imageUrl}
+        alt={`تصویر حرکت ${exercise.title}`}
+        priority={priority}
+        className="aspect-square min-h-[104px]"
+      />
+
+      <div className="min-w-0">
+        <div className="flex items-start justify-between gap-3">
+          <div className="min-w-0">
+            <h2 className="text-lg font-black leading-7 text-foreground">
+              {exercise.title}
+            </h2>
+            <p
+              dir="ltr"
+              className="mt-1 truncate text-left text-xs font-semibold text-muted"
+            >
+              {exercise.englishName}
+            </p>
+          </div>
+          <span className="hidden size-9 shrink-0 items-center justify-center rounded-2xl bg-surface-2 text-muted transition group-hover:bg-brand group-hover:text-white sm:inline-flex">
+            <ChevronLeft aria-hidden="true" size={18} strokeWidth={2.4} />
+          </span>
+        </div>
+
+        <div className="mt-4 flex flex-wrap gap-2">
+          {exercise.metrics.slice(0, 2).map((metric, index) => (
+            <MetricPill
+              key={metric.label}
+              label={metric.label}
+              value={metric.value}
+              tone={index === 0 ? "brand" : "neutral"}
+            />
+          ))}
+        </div>
+
+        <div className="mt-4 flex flex-wrap items-center gap-2">
+          {exercise.primaryMuscle ? (
+            <MuscleChip active>{exercise.primaryMuscle}</MuscleChip>
+          ) : null}
+          {exercise.equipment ? <MuscleChip>{exercise.equipment}</MuscleChip> : null}
+          <span className="inline-flex items-center gap-1.5 text-xs font-bold text-muted">
+            <Clock3 aria-hidden="true" size={14} />
+            {exercise.difficulty ?? "سطح تمرین"}
+          </span>
+        </div>
+      </div>
+    </>
+  );
+
+  if (onSelect) {
+    return (
+      <button
+        type="button"
+        className="group surface focus-ring grid w-full grid-cols-[104px_1fr] gap-4 rounded-[30px] p-3 text-start transition duration-200 hover:-translate-y-0.5 hover:border-brand/40 hover:shadow-[var(--app-shadow)] md:grid-cols-[132px_1fr] md:p-4"
+        onClick={() => onSelect(exercise)}
+      >
+        {content}
+      </button>
+    );
+  }
+
+  return (
+    <article className="surface grid grid-cols-[104px_1fr] gap-4 rounded-[30px] p-3 md:grid-cols-[132px_1fr] md:p-4">
+      {content}
+    </article>
+  );
+}
+
