@@ -1,3 +1,4 @@
+import { motion } from "motion/react";
 import { ExerciseCard } from "./ExerciseCard";
 import type { Exercise } from "@/features/workout";
 
@@ -21,16 +22,37 @@ export function ExerciseList({ exercises, onSelect }: ExerciseListProps) {
         </div>
       </div>
 
-      <div className="grid gap-4 lg:grid-cols-2">
+      <motion.div
+        className="grid gap-4 lg:grid-cols-2"
+        initial="hidden"
+        animate="show"
+        variants={{
+          hidden: {},
+          show: {
+            transition: {
+              staggerChildren: 0.055,
+              delayChildren: 0.08,
+            },
+          },
+        }}
+      >
         {exercises.map((exercise, index) => (
-          <ExerciseCard
+          <motion.div
             key={exercise.id}
-            exercise={exercise}
-            priority={index < 2}
-            onSelect={onSelect}
-          />
+            variants={{
+              hidden: { y: 18, opacity: 0 },
+              show: { y: 0, opacity: 1 },
+            }}
+            transition={{ duration: 0.34, ease: [0.16, 1, 0.3, 1] }}
+          >
+            <ExerciseCard
+              exercise={exercise}
+              priority={index < 2}
+              onSelect={onSelect}
+            />
+          </motion.div>
         ))}
-      </div>
+      </motion.div>
     </section>
   );
 }

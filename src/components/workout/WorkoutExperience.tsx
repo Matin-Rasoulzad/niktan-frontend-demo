@@ -12,14 +12,26 @@ type WorkoutExperienceProps = {
 
 export function WorkoutExperience({ workout }: WorkoutExperienceProps) {
   const [selectedExercise, setSelectedExercise] = useState<Exercise | null>(null);
+  const [isDetailOpen, setIsDetailOpen] = useState(false);
+
+  function openExercise(exercise: Exercise) {
+    setSelectedExercise(exercise);
+    setIsDetailOpen(true);
+  }
+
+  function closeExercise() {
+    setIsDetailOpen(false);
+  }
 
   return (
     <div className="app-container grid gap-8">
       <WorkoutHeader workout={workout} />
-      <ExerciseList exercises={workout.exercises} onSelect={setSelectedExercise} />
+      <ExerciseList exercises={workout.exercises} onSelect={openExercise} />
       <ExerciseDetailDialog
+        open={isDetailOpen}
         exercise={selectedExercise}
-        onClose={() => setSelectedExercise(null)}
+        onClose={closeExercise}
+        onClosed={() => setSelectedExercise(null)}
       />
     </div>
   );

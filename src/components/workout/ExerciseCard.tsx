@@ -1,3 +1,4 @@
+import { motion } from "motion/react";
 import { ChevronLeft, Clock3 } from "lucide-react";
 import { MediaFrame } from "@/components/ui/MediaFrame";
 import { MetricPill } from "@/components/ui/MetricPill";
@@ -69,20 +70,28 @@ export function ExerciseCard({
 
   if (onSelect) {
     return (
-      <button
+      <motion.button
         type="button"
-        className="group surface focus-ring grid w-full grid-cols-[104px_1fr] gap-4 rounded-[30px] p-3 text-start transition duration-200 hover:-translate-y-0.5 hover:border-brand/40 hover:shadow-[var(--app-shadow)] md:grid-cols-[132px_1fr] md:p-4"
+        className="group surface focus-ring grid w-full grid-cols-[104px_1fr] gap-4 rounded-[30px] p-3 text-start transition-colors duration-300 hover:border-brand/40 hover:shadow-[var(--app-shadow)] md:grid-cols-[132px_1fr] md:p-4"
+        whileHover={{ y: -4, scale: 1.01 }}
+        whileTap={{ y: 0, scale: 0.985 }}
+        transition={{ type: "spring", stiffness: 420, damping: 30, mass: 0.8 }}
         onClick={() => onSelect(exercise)}
       >
         {content}
-      </button>
+      </motion.button>
     );
   }
 
   return (
-    <article className="surface grid grid-cols-[104px_1fr] gap-4 rounded-[30px] p-3 md:grid-cols-[132px_1fr] md:p-4">
+    <motion.article
+      className="surface grid grid-cols-[104px_1fr] gap-4 rounded-[30px] p-3 md:grid-cols-[132px_1fr] md:p-4"
+      initial={{ y: 14, opacity: 0 }}
+      animate={{ y: 0, opacity: 1 }}
+      transition={{ duration: 0.32, ease: [0.16, 1, 0.3, 1] }}
+    >
       {content}
-    </article>
+    </motion.article>
   );
 }
 
