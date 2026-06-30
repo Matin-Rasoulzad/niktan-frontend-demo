@@ -25,8 +25,8 @@ export function WorkoutHeader({ workout }: WorkoutHeaderProps) {
           <ThemeToggle />
         </div>
 
-        <div className="mt-9 max-w-2xl">
-          <h1 className="text-4xl font-black leading-tight tracking-normal text-foreground md:text-6xl">
+        <div className="mt-8 max-w-2xl md:mt-9">
+          <h1 className="max-w-full text-balance text-3xl font-black leading-[1.45] tracking-normal text-foreground [overflow-wrap:anywhere] sm:text-4xl md:text-5xl">
             {workout.title}
           </h1>
           <p className="mt-5 max-w-xl text-base leading-8 text-muted md:text-lg">
