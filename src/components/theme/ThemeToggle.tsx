@@ -1,40 +1,34 @@
 "use client";
 
-import { Moon, Sun } from "lucide-react";
-import { useState } from "react";
+import { SunMoon } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 
 type Theme = "light" | "dark";
 
 function applyTheme(theme: Theme) {
   document.documentElement.dataset.theme = theme;
-  localStorage.setItem("niktan-theme", theme);
+
+  try {
+    localStorage.setItem("niktan-theme", theme);
+  } catch {
+    // Persisting the choice is best-effort; the visual state should still switch.
+  }
 }
 
 export function ThemeToggle() {
-  const [theme, setTheme] = useState<Theme>(() => {
-    if (typeof document === "undefined") {
-      return "light";
-    }
-
-    return document.documentElement.dataset.theme === "dark" ? "dark" : "light";
-  });
-
-  const nextTheme = theme === "dark" ? "light" : "dark";
-  const Icon = theme === "dark" ? Sun : Moon;
-
   return (
     <Button
       type="button"
       variant="ghost"
       size="icon"
-      aria-label={theme === "dark" ? "تغییر به حالت روشن" : "تغییر به حالت تاریک"}
+      aria-label="تغییر حالت نمایش"
       onClick={() => {
-        setTheme(nextTheme);
-        applyTheme(nextTheme);
+        const currentTheme =
+          document.documentElement.dataset.theme === "dark" ? "dark" : "light";
+        applyTheme(currentTheme === "dark" ? "light" : "dark");
       }}
     >
-      <Icon aria-hidden="true" size={18} strokeWidth={2.2} />
+      <SunMoon aria-hidden="true" size={18} strokeWidth={2.2} />
     </Button>
   );
 }

@@ -3,22 +3,22 @@
 @theme {
   --font-sans: var(--font-peyda), ui-sans-serif, system-ui, sans-serif;
 
-  --color-background: #f6f8f7;
-  --color-background-elevated: #eef4f2;
-  --color-surface: #ffffff;
-  --color-surface-2: #eef4f2;
-  --color-foreground: #10201e;
-  --color-muted: #60706d;
-  --color-border: #d7e2df;
-  --color-brand: #0f756d;
-  --color-brand-dark: #074a45;
-  --color-brand-soft: #d9f3ef;
-  --color-accent: #b98513;
-  --color-accent-soft: #fff4d1;
-  --color-danger: #c73f45;
-  --color-danger-soft: #ffe5e7;
-  --color-success: #168f72;
-  --color-success-soft: #dff8ef;
+  --color-background: var(--app-bg);
+  --color-background-elevated: var(--app-bg-elevated);
+  --color-surface: var(--app-surface);
+  --color-surface-2: var(--app-surface-2);
+  --color-foreground: var(--app-text);
+  --color-muted: var(--app-text-muted);
+  --color-border: var(--app-border);
+  --color-brand: var(--app-brand);
+  --color-brand-dark: var(--app-brand-dark);
+  --color-brand-soft: var(--app-brand-soft);
+  --color-accent: var(--app-accent);
+  --color-accent-soft: var(--app-accent-soft);
+  --color-danger: var(--app-danger);
+  --color-danger-soft: var(--app-danger-soft);
+  --color-success: var(--app-success);
+  --color-success-soft: var(--app-success-soft);
 }
 
 :root {

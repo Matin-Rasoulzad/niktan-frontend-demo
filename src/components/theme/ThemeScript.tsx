@@ -1,3 +1,5 @@
+import Script from "next/script";
+
 export function ThemeScript() {
   const code = `
     (() => {
@@ -10,6 +12,11 @@ export function ThemeScript() {
     })();
   `;
 
-  return <script dangerouslySetInnerHTML={{ __html: code }} />;
+  return (
+    <Script
+      id="niktan-theme-script"
+      strategy="afterInteractive"
+      dangerouslySetInnerHTML={{ __html: code }}
+    />
+  );
 }
-
