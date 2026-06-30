@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1400" viewBox="0 0 900 1400" role="img" aria-labelledby="title desc">
+  <title id="title">Mobile workout screen color usage</title>
+  <desc id="desc">Mobile RTL workout screen reference using exact app colors.</desc>
+  <rect width="900" height="1400" fill="#081211"/>
+  <rect x="190" y="60" width="520" height="1280" rx="64" fill="#050A0A"/>
+  <rect x="220" y="110" width="460" height="1180" rx="38" fill="#081211"/>
+  <text x="625" y="180" fill="#F4F7F6" font-size="28" font-family="Arial" text-anchor="end" direction="rtl">تمرین امروز</text>
+  <text x="625" y="225" fill="#9CAAA7" font-size="18" font-family="Arial" text-anchor="end" direction="rtl">تمام‌بدن · سطح مبتدی</text>
+  <rect x="260" y="270" width="380" height="180" rx="28" fill="#0F756D"/>
+  <text x="605" y="330" fill="#F4F7F6" font-size="26" font-family="Arial" text-anchor="end" direction="rtl">روز اول — قدرتی تمام‌بدن</text>
+  <text x="605" y="374" fill="#D9F3EF" font-size="17" font-family="Arial" text-anchor="end" direction="rtl">روی فرم درست تمرکز کن، نه وزنه سنگین.</text>
+  <rect x="280" y="400" width="96" height="32" rx="16" fill="#074A45"/>
+  <text x="328" y="422" fill="#F4F7F6" font-size="15" font-family="Arial" text-anchor="middle" direction="rtl">۶ حرکت</text>
+  <rect x="392" y="400" width="96" height="32" rx="16" fill="#074A45"/>
+  <text x="440" y="422" fill="#F4F7F6" font-size="15" font-family="Arial" text-anchor="middle" direction="rtl">۱۸ ست</text>
+  <rect x="504" y="400" width="96" height="32" rx="16" fill="#074A45"/>
+  <text x="552" y="422" fill="#F4F7F6" font-size="15" font-family="Arial" text-anchor="middle" direction="rtl">۶۰ ثانیه</text>
+  <rect x="260" y="480" width="380" height="82" rx="22" fill="#2E2614" stroke="#F2C14E" stroke-opacity=".35"/>
+  <circle cx="604" cy="521" r="14" fill="#F2C14E"/>
+  <text x="580" y="516" fill="#F4F7F6" font-size="17" font-family="Arial" text-anchor="end" direction="rtl">نکته مربی</text>
+  <text x="580" y="542" fill="#9CAAA7" font-size="14" font-family="Arial" text-anchor="end" direction="rtl">بین ست‌ها کامل استراحت کن و آب بنوش.</text>
+  <g transform="translate(260 600)">
+    <rect width="380" height="132" rx="24" fill="#101C1B" stroke="#263B38"/>
+    <rect x="252" y="18" width="104" height="96" rx="18" fill="#182927"/>
+    <circle cx="304" cy="66" r="24" fill="#0F756D"/>
+    <text x="230" y="45" fill="#F4F7F6" font-size="19" font-family="Arial" text-anchor="end" direction="rtl">اسکوات گابلت با دمبل</text>
+    <text x="230" y="72" fill="#9CAAA7" font-size="13" font-family="Arial" text-anchor="end">dumbbell goblet squat</text>
+    <rect x="28" y="88" width="84" height="28" rx="14" fill="#182927"/>
+    <text x="70" y="107" fill="#F4F7F6" font-size="13" font-family="Arial" text-anchor="middle" direction="rtl">۳ × ۱۰</text>
+    <rect x="122" y="88" width="90" height="28" rx="14" fill="#182927"/>
+    <text x="167" y="107" fill="#F4F7F6" font-size="13" font-family="Arial" text-anchor="middle" direction="rtl">۶۰ ثانیه</text>
+    <rect x="222" y="88" width="84" height="28" rx="14" fill="#12362D"/>
+    <text x="264" y="107" fill="#35CFA3" font-size="13" font-family="Arial" text-anchor="middle" direction="rtl">چهارسر</text>
+  </g>
+  <g transform="translate(260 760)">
+    <rect width="380" height="132" rx="24" fill="#101C1B" stroke="#263B38"/>
+    <rect x="252" y="18" width="104" height="96" rx="18" fill="#182927"/>
+    <circle cx="304" cy="66" r="24" fill="#0F756D"/>
+    <text x="230" y="45" fill="#F4F7F6" font-size="19" font-family="Arial" text-anchor="end" direction="rtl">ددلیفت رومانیایی با کش</text>
+    <text x="230" y="72" fill="#9CAAA7" font-size="13" font-family="Arial" text-anchor="end">band romanian deadlift</text>
+    <rect x="28" y="88" width="84" height="28" rx="14" fill="#182927"/>
+    <text x="70" y="107" fill="#F4F7F6" font-size="13" font-family="Arial" text-anchor="middle" direction="rtl">۳ × ۱۰</text>
+    <rect x="122" y="88" width="90" height="28" rx="14" fill="#182927"/>
+    <text x="167" y="107" fill="#F4F7F6" font-size="13" font-family="Arial" text-anchor="middle" direction="rtl">۶۰ ثانیه</text>
+    <rect x="222" y="88" width="96" height="28" rx="14" fill="#12362D"/>
+    <text x="270" y="107" fill="#35CFA3" font-size="13" font-family="Arial" text-anchor="middle" direction="rtl">همسترینگ</text>
+  </g>
+  <g transform="translate(260 920)">
+    <rect width="380" height="132" rx="24" fill="#101C1B" stroke="#263B38"/>
+    <rect x="252" y="18" width="104" height="96" rx="18" fill="#182927"/>
+    <circle cx="304" cy="66" r="24" fill="#0F756D"/>
+    <text x="230" y="45" fill="#F4F7F6" font-size="19" font-family="Arial" text-anchor="end" direction="rtl">استپ آپ با دمبل</text>
+    <text x="230" y="72" fill="#9CAAA7" font-size="13" font-family="Arial" text-anchor="end">Dumbbell Step Up</text>
+    <rect x="28" y="88" width="84" height="28" rx="14" fill="#182927"/>
+    <text x="70" y="107" fill="#F4F7F6" font-size="13" font-family="Arial" text-anchor="middle" direction="rtl">۳ × ۱۰</text>
+    <rect x="122" y="88" width="90" height="28" rx="14" fill="#182927"/>
+    <text x="167" y="107" fill="#F4F7F6" font-size="13" font-family="Arial" text-anchor="middle" direction="rtl">۶۰ ثانیه</text>
+    <rect x="222" y="88" width="84" height="28" rx="14" fill="#12362D"/>
+    <text x="264" y="107" fill="#35CFA3" font-size="13" font-family="Arial" text-anchor="middle" direction="rtl">سرینی</text>
+  </g>
+  <rect x="350" y="1200" width="200" height="48" rx="24" fill="#0F756D"/>
+  <text x="450" y="1231" fill="#F4F7F6" font-size="16" font-family="Arial" text-anchor="middle" direction="rtl">مشاهده جزئیات</text>
+</svg>
+

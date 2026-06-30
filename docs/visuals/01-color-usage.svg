@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080" role="img" aria-labelledby="title desc">
+  <title id="title">Exact color usage board</title>
+  <desc id="desc">Design token usage for the Persian workout app.</desc>
+  <rect width="1440" height="1080" fill="#081211"/>
+  <rect x="80" y="80" width="1280" height="920" rx="32" fill="#101C1B" stroke="#263B38" stroke-width="2"/>
+  <text x="1300" y="155" fill="#F4F7F6" font-size="42" font-family="Arial" text-anchor="end" direction="rtl">کاربرد دقیق رنگ‌ها</text>
+  <text x="1300" y="205" fill="#9CAAA7" font-size="24" font-family="Arial" text-anchor="end" direction="rtl">Niktan workout UI color system</text>
+  <g transform="translate(140 280)">
+    <rect width="250" height="160" rx="24" fill="#0F756D"/>
+    <text x="220" y="62" fill="#F4F7F6" font-size="24" font-family="Arial" text-anchor="end">--brand</text>
+    <text x="220" y="105" fill="#F4F7F6" font-size="22" font-family="Arial" text-anchor="end">#0F756D</text>
+    <text x="220" y="135" fill="#D9F3EF" font-size="16" font-family="Arial" text-anchor="end" direction="rtl">CTA / active</text>
+  </g>
+  <g transform="translate(430 280)">
+    <rect width="250" height="160" rx="24" fill="#074A45"/>
+    <text x="220" y="62" fill="#F4F7F6" font-size="24" font-family="Arial" text-anchor="end">--brand-dark</text>
+    <text x="220" y="105" fill="#F4F7F6" font-size="22" font-family="Arial" text-anchor="end">#074A45</text>
+    <text x="220" y="135" fill="#9CAAA7" font-size="16" font-family="Arial" text-anchor="end">pressed / depth</text>
+  </g>
+  <g transform="translate(720 280)">
+    <rect width="250" height="160" rx="24" fill="#D9F3EF"/>
+    <text x="220" y="62" fill="#074A45" font-size="24" font-family="Arial" text-anchor="end">--brand-soft</text>
+    <text x="220" y="105" fill="#074A45" font-size="22" font-family="Arial" text-anchor="end">#D9F3EF</text>
+    <text x="220" y="135" fill="#0F756D" font-size="16" font-family="Arial" text-anchor="end">rare light chip</text>
+  </g>
+  <g transform="translate(1010 280)">
+    <rect width="250" height="160" rx="24" fill="#F2C14E"/>
+    <text x="220" y="62" fill="#081211" font-size="24" font-family="Arial" text-anchor="end">--accent</text>
+    <text x="220" y="105" fill="#081211" font-size="22" font-family="Arial" text-anchor="end">#F2C14E</text>
+    <text x="220" y="135" fill="#182927" font-size="16" font-family="Arial" text-anchor="end">coach tip</text>
+  </g>
+  <g transform="translate(140 510)">
+    <rect width="250" height="160" rx="24" fill="#081211" stroke="#263B38" stroke-width="2"/>
+    <text x="220" y="62" fill="#F4F7F6" font-size="24" font-family="Arial" text-anchor="end">--bg</text>
+    <text x="220" y="105" fill="#F4F7F6" font-size="22" font-family="Arial" text-anchor="end">#081211</text>
+    <text x="220" y="135" fill="#9CAAA7" font-size="16" font-family="Arial" text-anchor="end">page</text>
+  </g>
+  <g transform="translate(430 510)">
+    <rect width="250" height="160" rx="24" fill="#101C1B" stroke="#263B38" stroke-width="2"/>
+    <text x="220" y="62" fill="#F4F7F6" font-size="24" font-family="Arial" text-anchor="end">--surface</text>
+    <text x="220" y="105" fill="#F4F7F6" font-size="22" font-family="Arial" text-anchor="end">#101C1B</text>
+    <text x="220" y="135" fill="#9CAAA7" font-size="16" font-family="Arial" text-anchor="end">cards</text>
+  </g>
+  <g transform="translate(720 510)">
+    <rect width="250" height="160" rx="24" fill="#182927" stroke="#263B38" stroke-width="2"/>
+    <text x="220" y="62" fill="#F4F7F6" font-size="24" font-family="Arial" text-anchor="end">--surface-2</text>
+    <text x="220" y="105" fill="#F4F7F6" font-size="22" font-family="Arial" text-anchor="end">#182927</text>
+    <text x="220" y="135" fill="#9CAAA7" font-size="16" font-family="Arial" text-anchor="end">metrics</text>
+  </g>
+  <g transform="translate(1010 510)">
+    <rect width="250" height="160" rx="24" fill="#263B38"/>
+    <text x="220" y="62" fill="#F4F7F6" font-size="24" font-family="Arial" text-anchor="end">--border</text>
+    <text x="220" y="105" fill="#F4F7F6" font-size="22" font-family="Arial" text-anchor="end">#263B38</text>
+    <text x="220" y="135" fill="#9CAAA7" font-size="16" font-family="Arial" text-anchor="end">lines</text>
+  </g>
+  <g transform="translate(140 740)">
+    <rect width="250" height="130" rx="24" fill="#F4F7F6"/>
+    <text x="220" y="58" fill="#081211" font-size="24" font-family="Arial" text-anchor="end">--text</text>
+    <text x="220" y="96" fill="#081211" font-size="22" font-family="Arial" text-anchor="end">#F4F7F6</text>
+  </g>
+  <g transform="translate(430 740)">
+    <rect width="250" height="130" rx="24" fill="#9CAAA7"/>
+    <text x="220" y="58" fill="#081211" font-size="24" font-family="Arial" text-anchor="end">--text-muted</text>
+    <text x="220" y="96" fill="#081211" font-size="22" font-family="Arial" text-anchor="end">#9CAAA7</text>
+  </g>
+  <g transform="translate(720 740)">
+    <rect width="250" height="130" rx="24" fill="#35CFA3"/>
+    <text x="220" y="58" fill="#081211" font-size="24" font-family="Arial" text-anchor="end">--success</text>
+    <text x="220" y="96" fill="#081211" font-size="22" font-family="Arial" text-anchor="end">#35CFA3</text>
+  </g>
+  <g transform="translate(1010 740)">
+    <rect width="250" height="130" rx="24" fill="#E85D5D"/>
+    <text x="220" y="58" fill="#F4F7F6" font-size="24" font-family="Arial" text-anchor="end">--danger</text>
+    <text x="220" y="96" fill="#F4F7F6" font-size="22" font-family="Arial" text-anchor="end">#E85D5D</text>
+  </g>
+</svg>
+
