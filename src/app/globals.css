@@ -39,6 +39,30 @@
   --app-danger-soft: #ffe5e7;
   --app-success: #168f72;
   --app-success-soft: #dff8ef;
+  --app-shadow: 0 24px 70px rgb(22 55 50 / 0.13);
+  --app-shadow-soft: 0 12px 34px rgb(22 55 50 / 0.1);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --app-bg: #081211;
+  --app-bg-elevated: #0b1716;
+  --app-surface: #101c1b;
+  --app-surface-2: #182927;
+  --app-text: #f4f7f6;
+  --app-text-muted: #9caaa7;
+  --app-border: #263b38;
+  --app-brand: #0f756d;
+  --app-brand-dark: #074a45;
+  --app-brand-soft: #d9f3ef;
+  --app-accent: #f2c14e;
+  --app-accent-soft: #2e2614;
+  --app-danger: #e85d5d;
+  --app-danger-soft: #351a1a;
+  --app-success: #35cfa3;
+  --app-success-soft: #12362d;
+  --app-shadow: 0 24px 70px rgb(0 0 0 / 0.35);
+  --app-shadow-soft: 0 12px 34px rgb(0 0 0 / 0.24);
 }
 
 * {
@@ -59,6 +83,12 @@ body {
     radial-gradient(circle at 84% 4%, rgb(15 117 109 / 0.12), transparent 30rem),
     linear-gradient(180deg, #f9fbfa 0%, var(--app-bg) 42%, #edf4f2 100%);
   color: var(--app-text);
+}
+
+:root[data-theme="dark"] body {
+  background:
+    radial-gradient(circle at 84% 4%, rgb(15 117 109 / 0.2), transparent 32rem),
+    linear-gradient(180deg, #0c1817 0%, var(--app-bg) 45%, #06100f 100%);
 }
 
 button,
@@ -82,6 +112,31 @@ video {
   color: #ffffff;
 }
 
+.app-shell {
+  min-height: 100dvh;
+  padding: 24px 16px 40px;
+}
+
+.app-container {
+  width: min(100%, 1120px);
+  margin-inline: auto;
+}
+
+.surface {
+  background: color-mix(in srgb, var(--app-surface) 96%, transparent);
+  border: 1px solid var(--app-border);
+  box-shadow: var(--app-shadow-soft);
+}
+
+.focus-ring {
+  outline: 2px solid transparent;
+  outline-offset: 3px;
+}
+
+.focus-ring:focus-visible {
+  outline-color: var(--app-brand);
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -92,4 +147,3 @@ video {
     transition-duration: 0.01ms !important;
   }
 }
-
