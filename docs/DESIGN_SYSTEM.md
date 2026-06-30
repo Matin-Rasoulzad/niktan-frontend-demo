@@ -14,19 +14,23 @@ The tone should be:
 
 ## Font
 
-Use Peyda as the primary typeface.
+Use IRANYekan as the primary typeface.
 
 Provided source:
 
-`E:/Downloads/PeydaWebVF_subset.woff2`
+`fonts/IRANYekanXVF.woff`
 
 Implementation plan:
 
-- Copy to `public/fonts/PeydaWebVF_subset.woff2`.
+- Copy the variable WOFF font to `public/fonts/IRANYekanXVF.woff`.
 - Load with `next/font/local`.
-- Expose as a CSS variable, for example `--font-peyda`.
+- Expose as a CSS variable, for example `--font-iran-yekan`.
 - Apply it globally to Persian UI text.
 - Keep English exercise names readable with `dir="ltr"` and a quiet secondary style.
+
+Vendored file:
+
+- `public/fonts/IRANYekanXVF.woff`
 
 ## Color Direction
 

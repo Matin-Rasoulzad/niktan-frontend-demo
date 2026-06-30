@@ -11,14 +11,14 @@ Tasks:
 - Add Base UI, Motion for React, Zod.
 - Add TanStack Query only if external data mode is implemented.
 - Add React Hook Form only if a form is introduced.
-- Copy Peyda font to `public/fonts`.
+- Copy the selected IRANYekan font file to `public/fonts`.
 - Configure `next/font/local`.
 - Add base metadata and RTL document setup.
 
 Acceptance:
 
 - App boots locally.
-- Peyda renders.
+- IRANYekan renders.
 - RTL document direction is correct.
 - No unused demo content remains.
 
@@ -48,7 +48,7 @@ Tasks:
 
 - Add Tailwind v4 theme variables.
 - Add global tokens and semantic color classes.
-- Implement Peyda typography scale.
+- Implement IRANYekan typography scale.
 - Create reusable UI primitives: button, chip, metric pill, media frame.
 - Add image fallback state.
 

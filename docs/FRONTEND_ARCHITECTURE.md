@@ -52,7 +52,7 @@ src/
       remote-media.ts
   public/
     fonts/
-      PeydaWebVF_subset.woff2
+      IRANYekanXVF.woff
 ```
 
 ## Data Strategy

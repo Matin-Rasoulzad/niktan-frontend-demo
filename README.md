@@ -12,7 +12,7 @@ The goal is intentionally narrow: turn a workout data source into a polished, mo
 - Base UI
 - Motion for React
 - Zod
-- Peyda local variable font
+- IRANYekan local variable font
 
 TanStack Query and React Hook Form are part of the target stack, but they are not used in this first scope because the current product has no client refetching workflow and no forms. The data boundary is ready for TanStack Query if the workout source becomes a client-refetched endpoint.
 
@@ -39,7 +39,7 @@ npm run dev -- --port 3001
 
 - Mobile-first Persian RTL workout page.
 - Light mode first, with an optional dark theme toggle.
-- Local Peyda font through `next/font/local`.
+- Local IRANYekan font through `next/font/local`.
 - Data-driven exercise cards from a validated workout model.
 - Zod schema validation and normalization layer.
 - Remote workout endpoint support through `WORKOUT_DAY_URL`.

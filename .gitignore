@@ -14,3 +14,4 @@ pnpm-debug.log*
 Thumbs.db
 *.log
 /fonts/
+.chrome-font-qa*/
