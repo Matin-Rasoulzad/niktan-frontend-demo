@@ -1,8 +1,6 @@
 # Niktan Frontend Demo
 
-Persian RTL "Today's Workout" demo built as a focused frontend hiring assignment.
-
-The project turns a workout data source into a polished, mobile-first training screen with validated data, local typography, responsive UI, smooth interactions, and a high-impact exercise detail sheet. It is intentionally a demo deliverable, not a deployed production service.
+This project turns a workout data source into a polished, mobile-first training screen with validated data, local typography, responsive UI, smooth interactions, and a high-impact exercise detail sheet. It is intentionally a demo deliverable, not a deployed production service.
 
 ## Project Snapshot
 
@@ -119,4 +117,8 @@ Browser QA was also used for mobile and desktop layout checks, detail-dialog int
 
 ## AI Usage
 
-AI was used as an engineering accelerator for planning, implementation support, review, and QA. The final code remains data-driven, manually inspected, and verified with local checks.
+AI was used across the whole process as an acceleration layer: planning, product framing, frontend implementation, documentation, review, and QA. It was not treated as an autonomous replacement for engineering judgment.
+
+The most important part of the workflow was human-in-the-loop development, as discussed in the meeting: product direction, UX taste, acceptance decisions, and final review stayed with the human owner while AI helped move faster through exploration and execution.
+
+Codex 5.5 with low-medium reasoning was used for this iteration because Claude was not available at the time. The final code remains data-driven, manually inspected, and verified with local checks.
